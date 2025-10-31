@@ -156,7 +156,7 @@ fn handle_delete_request(request: &str) -> (String, String) {
                     &[&id]
                 )
                 .unwrap();
-            
+
             if row_affected == 0 {
                 return (NOT_FOUND.to_string(), "User not found".to_string());
             }
